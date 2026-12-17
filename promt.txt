@@ -1,0 +1,22 @@
+We are building a production-ready Gym Management System 
+using Next.js 16.5 (App Router), TypeScript, PostgreSQL (Drizzle ORM),
+ and Redis (Docker Compose). Act as a Principal Architect and generate 
+ a concise prompt for Claude Code to create: 1. A root 'CLAUDE.md' 
+ (under 80 lines) enforcing 'feat/*' git branches (never touch 'main'), 
+ 'pnpm lint/typecheck/test' quality gates, server-side RBAC ('ADMIN', 'TRAINER', 'MEMBER'),
+  Zod validation, and IDOR prevention. 2. Two focused skills : 
+  'feature-handoff' (to generate Manual Test checklists and update 
+'docs/handoff.md' at session end) and 'security-audit'.
+- Create .github/wdrkflows/ci.yml' that runs on every Pull Request to 'main', spins up PostgreSQL and
+Redis service containers, and executes pnpm verify'.
+
+database:
+Our AI governance files ('CLAUDE.md, skills, and 'docs/handoff.md') are ready.
+
+Generate the engineering prompt for Claude Code to build Phase 1 on a new branch
+'feat/core-schema-auth':
+- Design the Drizzle PostgreSQL schema ('users', 'memberships', 'gym_classes',
+'bookings') with proper B-Tree indexes for fast member lookups.
+- Implement HttpOnly cookie session auth, server-side RBAC, and strict IDOR
+ownership checks so members only access their own data.
+- Include automated tests and trigger the 'feature-handoff skill at the end.

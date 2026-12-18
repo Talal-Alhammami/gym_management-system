@@ -26,7 +26,7 @@ export async function logoutAction(): Promise<ActionResult<null>> {
 export async function loginFormAction(_prev: ActionResult<LoggedIn> | null, formData: FormData) {
   const result = await loginAction({ email: formData.get("email"), password: formData.get("password") });
   if (!result.ok) return result;
-  redirect(result.data.role === "MEMBER" ? "/bookings" : "/");
+  redirect(result.data.role === "MEMBER" ? "/bookings" : result.data.role === "TRAINER" ? "/trainer" : "/admin");
 }
 
 export async function logoutFormAction(): Promise<void> {

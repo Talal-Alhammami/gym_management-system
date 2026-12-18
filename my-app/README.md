@@ -9,7 +9,7 @@ A role-based gym management app for members, trainers, and administrators. It us
 - Administrators can manage users, memberships, and class schedules.
 - The server enforces role-based access, validates input, limits login attempts, and prevents duplicate or over-capacity bookings.
 
-The login and member-booking interfaces are available. The admin, trainer, and profile user interfaces are the next implementation stage; their server-side actions already exist.
+The landing page, login, member bookings, profile, trainer attendance, and administrator management interfaces are available. Integration and browser tests are the next implementation stage.
 
 ## Prerequisites
 
